@@ -1,0 +1,33 @@
+# format guga_subspace_solver_result_v1
+# status ok
+# n_configurations 84
+# basis sd
+# n_csfs 28
+# stot 0
+# irrep 0
+# n_roots 1
+# davidson_iterations 0
+# davidson_matvecs 0
+# n_nonzero 784
+# time_csf_generation .000
+# time_hamiltonian .000
+# time_davidson .000
+# time_rdms .000
+# section energies
+1  -4.9035962044946979E+00
+# section occupancies_root_1_alpha
+1   9.0131339273620046E-13
+2   9.9999993758288419E-01
+3   9.9999999999903411E-01
+4   9.9999992194173892E-01
+5   6.2416279757864903E-08
+6   7.8059162113385766E-08
+7   2.9336715719015474E-17
+# section occupancies_root_1_beta
+1   2.4426973282134793E-12
+2   9.9999999999754285E-01
+3   9.9999985952525416E-01
+4   7.8058182324491038E-08
+5   8.3401035996332502E-17
+6   2.9850956544158432E-13
+7   6.2416279646118626E-08

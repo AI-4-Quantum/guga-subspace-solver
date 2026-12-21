@@ -1,0 +1,24 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install gfortran, CMake, OpenBLAS
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gfortran cmake libopenblas-dev python3
+      - name: Configure
+        # no -march=native on shared CI runners
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DGSS_NATIVE=OFF
+      - name: Build
+        run: cmake --build build -j 4
+      - name: Test
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+        run: ctest --test-dir build -j 4 --output-on-failure

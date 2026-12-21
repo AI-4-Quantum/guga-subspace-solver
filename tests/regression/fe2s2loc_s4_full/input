@@ -1,0 +1,7 @@
+# format guga_subspace_solver_v1
+# fcidump @DATA@/fe2s2_loc.FciDmp
+# stot 4
+# irrep -1
+# n_roots 1
+# output_dir @OUT@
+# configurations full

@@ -1,0 +1,15 @@
+# format guga_subspace_solver_result_v1
+# status empty_space
+# n_configurations 10
+# basis csf
+# n_csfs 0
+# stot 4
+# irrep -1
+# n_roots 1
+# davidson_iterations 0
+# davidson_matvecs 0
+# n_nonzero 0
+# time_csf_generation .000
+# time_hamiltonian .000
+# time_davidson .000
+# time_rdms .000

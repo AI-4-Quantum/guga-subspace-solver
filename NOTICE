@@ -1,0 +1,42 @@
+guga-subspace-solver
+====================
+
+This program is derived from NECI (N-Electron Configuration Interaction), a program for
+Full Configuration Interaction Quantum Monte Carlo.
+
+    NECI: https://github.com/ghb24/NECI_STABLE
+    FCIQMC code initially developed by George Booth and Ali Alavi, 2013.
+    Copyright (c) 2013, Ali Alavi.
+    Contributors to NECI: Ali Alavi, Robert Anderson, Nick Blunt, Luca Bonfirraro,
+    George Booth, Deirdre Cleland, Matias E. di Mauro, Werner Dobrautz, Khaldoon Ghanem,
+    Kai Guther, Philip Haupt, Peter Jeszenski, Giovanni Li Manni, Niklas Liebermann,
+    Florian Merz, Jennifer Mohr, Catherine Overy, Arta Safari, Pradipta Samanta,
+    Lauretta Schwarz, James Shepherd, Simon Smart, Maru Song, James Spencer, Anthony Stone,
+    Pierre-Louis Taillat, Alex Thom, Robert Thomas, David Thompson, Demetrio Vilardi,
+    Eugenio Vitale, Oskar Weser.
+    NECI is distributed under the GNU General Public License, version 3.
+
+The GUGA (spin-adapted) implementation in NECI is the work of W. Dobrautz
+(PhD thesis, University of Stuttgart, 2019, doi:10.18419/opus-10593).
+
+The source files were taken from the NECI development fork fkfest/NECI (not public), branch
+feature/guga-subspace-solver, commit 2e887f38f, and adapted by Werner Dobrautz in 2026:
+
+    src/guga_data.F90           <- NECI src/GUGA/guga_data.F90
+    src/guga_bitRepOps.F90      <- NECI src/GUGA/guga_bitRepOps.F90
+    src/guga_matrixElements.F90 <- NECI src/GUGA/guga_matrixElements.F90
+    src/guga_rdm.F90            <- NECI src/GUGA/guga_rdm.F90 (with the RDM finalisation of
+                                   src/rdm_finalising.F90 and src/rdm_data_utils.F90)
+    src/guga_subspace_solver.F90 <- NECI src/GUGA/guga_subspace_solver.F90
+    src/main.F90                <- NECI tools/guga_subspace_solver.F90
+    src/slater_condon.F90       <- follows NECI src/sltcnd.fpp and GetBitExcitation in
+                                   src/DetBitOps.F90
+    src/macros.h, src/gss_*.F90 <- small replacements of NECI's macros.h, lib/constants.F90,
+                                   lib/basic_float_math.fpp, lib/util_mod.fpp, SystemData,
+                                   OneEInts, IntegralsData and the bit-representation modules
+
+Each adapted file states its origin and the changes in its header.
+
+Modifications and new code: Copyright (c) 2026 Werner Dobrautz.
+
+The whole program is distributed under the GNU General Public License, version 3 (see LICENSE).

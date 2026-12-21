@@ -1,0 +1,18 @@
+# format guga_subspace_solver_result_v1
+# status ok
+# n_configurations 30
+# basis csf
+# n_csfs 8
+# stot 0
+# irrep 0
+# n_roots 2
+# davidson_iterations 3
+# davidson_matvecs 8
+# n_nonzero 34
+# time_csf_generation .000
+# time_hamiltonian .023
+# time_davidson .000
+# time_rdms .001
+# section energies
+1  -1.4956234952909134E+02
+2  -1.4869552916416430E+02

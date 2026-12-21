@@ -1,0 +1,8 @@
+# format guga_subspace_solver_v1
+# fcidump @DATA@/o2_qsv.FciDmp
+# stot 2
+# irrep 3
+# n_roots 3
+# configuration_weights yes
+# output_dir @OUT@
+# configurations full

@@ -1,0 +1,20 @@
+{
+  "title": "guga-subspace-solver: a standalone spin-adapted (GUGA) configuration-interaction solver for a subspace of configurations",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Dobrautz, Werner",
+      "orcid": "0000-0001-6479-1874",
+      "affiliation": "Center for Advanced Systems Understanding (CASUS), Helmholtz-Zentrum Dresden-Rossendorf (HZDR)"
+    }
+  ],
+  "description": "Standalone Fortran program that diagonalises an active-space Hamiltonian (FCIDUMP) in the space of all configuration state functions of total spin S on a given list of spatial configurations, e.g. from sample-based quantum diagonalisation, with the graphical unitary group approach (GUGA), and writes energies, exact spin-free 1- and 2-RDMs in the OpenMolcas format and configuration weights. A determinant mode solves the same problem in the span of given Slater determinants. Derived from the GUGA code of NECI.",
+  "license": "GPL-3.0-only",
+  "keywords": ["graphical unitary group approach", "configuration state functions", "spin adaptation", "selected configuration interaction", "quantum-selected configuration interaction", "CASSCF"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/AI-4-Quantum/guga-subspace-solver", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "10.1063/1.5108908", "relation": "isDerivedFrom", "scheme": "doi"},
+    {"identifier": "https://github.com/ghb24/NECI_STABLE", "relation": "isDerivedFrom", "scheme": "url"}
+  ]
+}

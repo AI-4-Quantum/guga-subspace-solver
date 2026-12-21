@@ -1,0 +1,10 @@
+# format guga_subspace_solver_v1
+# fcidump @DATA@/rand_7o5e.FciDmp
+# stot 1
+# irrep 0
+# n_roots 2
+# solver davidson
+# davidson_preconditioner diagonal
+# davidson_olsen no
+# output_dir @OUT@
+# configurations full

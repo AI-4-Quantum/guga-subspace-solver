@@ -1,0 +1,9 @@
+# format guga_subspace_solver_v1
+# fcidump @DATA@/rand_8o8e.FciDmp
+# stot 0
+# irrep -1
+# n_roots 3
+# solver davidson
+# configuration_weights yes
+# output_dir @OUT@
+# configurations full

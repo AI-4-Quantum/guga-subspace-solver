@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper and the software release."
+title: "guga-subspace-solver: a standalone spin-adapted (GUGA) configuration-interaction solver for a subspace of configurations"
+type: software
+authors:
+  - family-names: Dobrautz
+    given-names: Werner
+    orcid: "https://orcid.org/0000-0001-6479-1874"
+    affiliation: "Center for Advanced Systems Understanding (CASUS), Helmholtz-Zentrum Dresden-Rossendorf (HZDR)"
+version: "1.0.0"
+license: GPL-3.0-only
+repository-code: "https://github.com/AI-4-Quantum/guga-subspace-solver"
+keywords:
+  - graphical unitary group approach
+  - configuration state functions
+  - spin adaptation
+  - selected configuration interaction
+  - quantum-selected configuration interaction
+  - CASSCF
+preferred-citation:
+  type: article
+  title: "Spin-adapted quantum-selected configuration interaction in complete active space self-consistent field calculations"
+  authors:
+    - family-names: Brunander
+      given-names: Hampus
+    - family-names: Ricci
+      given-names: Emanuele
+    - family-names: Dobrautz
+      given-names: Werner
+      orcid: "https://orcid.org/0000-0001-6479-1874"
+  status: submitted
+  year: 2026
+references:
+  - type: article
+    title: "Efficient formulation of full configuration interaction quantum Monte Carlo in a spin eigenbasis via the graphical unitary group approach"
+    authors:
+      - family-names: Dobrautz
+        given-names: Werner
+      - family-names: Smart
+        given-names: Simon D.
+      - family-names: Alavi
+        given-names: Ali
+    journal: "The Journal of Chemical Physics"
+    volume: 151
+    issue: 9
+    start: "094104"
+    year: 2019
+    doi: "10.1063/1.5108908"
+  - type: software
+    title: "NECI: N-Electron Configuration Interaction"
+    authors:
+      - name: "Ali Alavi and the NECI contributors"
+    url: "https://github.com/ghb24/NECI_STABLE"
+    license: GPL-3.0-only
